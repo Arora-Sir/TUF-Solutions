@@ -1,6 +1,6 @@
-# [Call Count Between Pairs](https://takeuforward.org/practice/sql/call-count-between-pairs?category=conditional-logic-and-calculations&source=sql---75-frequently-asked-interview-questions)
+# [Call Count Between Pairs](https://takeuforward.org/practice/core-subject/call-count-between-pairs?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
+![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 
 ---
 
