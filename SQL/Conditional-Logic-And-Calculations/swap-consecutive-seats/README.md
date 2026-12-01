@@ -1,6 +1,6 @@
-# [Swap Consecutive Seats](https://takeuforward.org/practice/sql/swap-consecutive-seats?category=conditional-logic-and-calculations&source=sql---75-frequently-asked-interview-questions)
+# [Swap Consecutive Seats](https://takeuforward.org/practice/core-subject/swap-consecutive-seats?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
+![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 
 ---
 
