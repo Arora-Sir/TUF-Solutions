@@ -1,6 +1,6 @@
-# [Sales Analysis](https://takeuforward.org/practice/sql/sales-analysis?category=joins-and-aggregation&source=sql---75-frequently-asked-interview-questions)
+# [Sales Analysis](https://takeuforward.org/practice/core-subject/sales-analysis?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
+![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-22c55e?style=for-the-badge)
 
 ---
 
