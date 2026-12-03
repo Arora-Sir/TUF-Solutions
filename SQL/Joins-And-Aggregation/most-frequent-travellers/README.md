@@ -1,6 +1,6 @@
-# [Most Frequent Travellers](https://takeuforward.org/practice/sql/most-frequent-travellers?category=joins-and-aggregation&source=sql---75-frequently-asked-interview-questions)
+# [Most Frequent Travellers](https://takeuforward.org/practice/core-subject/most-frequent-travellers?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
+![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-22c55e?style=for-the-badge)
 
 ---
 
