@@ -1,6 +1,6 @@
-# [Boolean Expression Evaluator](https://takeuforward.org/practice/sql/boolean-expression-evaluator?category=self-joins-and-relationship-queries&source=sql---75-frequently-asked-interview-questions)
+# [Boolean Expression Evaluator](https://takeuforward.org/practice/core-subject/boolean-expression-evaluator?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
+![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 
 ---
 
