@@ -1,6 +1,6 @@
-# [Suggested Pages](https://takeuforward.org/practice/sql/suggested-pages?category=self-joins-and-relationship-queries&source=sql---75-frequently-asked-interview-questions)
+# [Suggested Pages](https://takeuforward.org/practice/core-subject/suggested-pages?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
+![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 
 ---
 
