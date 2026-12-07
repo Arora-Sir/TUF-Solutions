@@ -1,6 +1,6 @@
-# [A & B Buyers Without C](https://takeuforward.org/practice/sql/a-b-buyers-without-c?category=subqueries-and-missing-records&source=sql---75-frequently-asked-interview-questions)
+# [A & B Buyers Without C](https://takeuforward.org/practice/core-subject/a-b-buyers-without-c?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
+![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 
 ---
 
