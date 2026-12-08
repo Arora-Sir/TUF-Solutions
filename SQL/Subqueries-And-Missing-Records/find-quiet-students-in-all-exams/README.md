@@ -1,6 +1,6 @@
-# [Find Quiet Students in All Exams](https://takeuforward.org/practice/sql/find-quiet-students-in-all-exams?source=sql---75-frequently-asked-interview-questions&category=subqueries-and-missing-records)
+# [Find Quiet Students in All Exams](https://takeuforward.org/practice/core-subject/find-quiet-students-in-all-exams?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
+![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 
 ---
 
