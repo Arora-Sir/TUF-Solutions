@@ -1,6 +1,6 @@
-# [Reshape Products Data](https://takeuforward.org/practice/sql/reshape-products-data?category=set-operations-and-combined-results&source=sql---75-frequently-asked-interview-questions)
+# [Reshape Products Data](https://takeuforward.org/practice/core-subject/reshape-products-data?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
+![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-22c55e?style=for-the-badge)
 
 ---
 
