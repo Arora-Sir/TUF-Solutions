@@ -1,6 +1,6 @@
-# [Incomplete Employee Records](https://takeuforward.org/practice/sql/incomplete-employee-records?source=sql---75-frequently-asked-interview-questions&category=set-operations-and-combined-results)
+# [Incomplete Employee Records](https://takeuforward.org/practice/core-subject/incomplete-employee-records?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
+![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-22c55e?style=for-the-badge)
 
 ---
 
