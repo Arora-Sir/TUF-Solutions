@@ -1,4 +1,4 @@
-# [Football Team Scores](https://takeuforward.org/practice/sql/football-team-scores?category=set-operations-and-combined-results&source=sql---75-frequently-asked-interview-questions)
+# [Football Team Scores](https://takeuforward.org/practice/core-subject/football-team-scores?subject=dbms-databases-and-sql-explained-deeply)
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 
