@@ -2,8 +2,8 @@
 
 SELECT t.team_id, t.team_name, COALESCE(SUM(m.points), 0) AS num_points
 FROM Teams t
-LEFT JOIN (
-    SELECT host_team AS team_id,
+LEFT JOIN
+    (SELECT host_team AS team_id,
         CASE 
             WHEN host_goals>guest_goals THEN 3
             WHEN host_goals=guest_goals THEN 1
