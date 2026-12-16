@@ -1,4 +1,4 @@
-# [Safe Investment Countries](https://takeuforward.org/practice/sql/safe-investment-countries?category=set-operations-and-combined-results&source=sql---75-frequently-asked-interview-questions)
+# [Safe Investment Countries](https://takeuforward.org/practice/core-subject/safe-investment-countries?subject=dbms-databases-and-sql-explained-deeply)
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 

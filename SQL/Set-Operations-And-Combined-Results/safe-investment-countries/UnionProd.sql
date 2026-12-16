@@ -8,11 +8,10 @@ JOIN Person p
 -- Although both are alraedy type as varchar, so not needed the CAST here specifically for this problem.
 
 -- JOIN Calls c ON p.id IN (c.caller_id, c.callee_id)
-JOIN (
-    SELECT caller_id AS person_id, duration FROM Calls
-    UNION ALL
-    SELECT callee_id AS person_id, duration FROM Calls
-) c ON p.id=c.person_id
+JOIN (SELECT caller_id AS person_id, duration FROM Calls
+      UNION ALL
+      SELECT callee_id AS person_id, duration FROM Calls
+     ) AS c ON p.id=c.person_id
 
 GROUP BY co.name
 HAVING AVG(c.duration)>(SELECT AVG(duration) FROM Calls);
