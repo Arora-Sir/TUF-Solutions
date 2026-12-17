@@ -3,7 +3,7 @@
 (
   SELECT name AS results
   FROM Users u
-  JOIN (
+  JOIN(
     SELECT user_id, COUNT(*) AS rating_count
     FROM MovieRating
     GROUP BY user_id
@@ -11,11 +11,13 @@
   ORDER BY rating_count DESC, name ASC
   LIMIT 1
 )
+
 UNION ALL
+
 (
   SELECT title AS results
   FROM Movies m
-  JOIN (
+  JOIN(
     SELECT movie_id, AVG(rating) AS avg_rating
     FROM MovieRating
     WHERE created_at BETWEEN '2020-02-01' AND '2020-02-29'
