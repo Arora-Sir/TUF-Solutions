@@ -1,4 +1,4 @@
-# [Immediate First Orders Percentage](https://takeuforward.org/practice/sql/immediate-first-orders-percentage?category=date-and-time-analysis&source=sql---75-frequently-asked-interview-questions)
+# [Immediate First Orders Percentage](https://takeuforward.org/practice/core-subject/immediate-first-orders-percentage?subject=dbms-databases-and-sql-explained-deeply)
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 
