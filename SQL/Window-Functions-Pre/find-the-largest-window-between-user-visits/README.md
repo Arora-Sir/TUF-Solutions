@@ -1,6 +1,6 @@
-# [Find the Largest Window Between User Visits](https://takeuforward.org/practice/sql/find-the-largest-window-between-user-visits?category=window-functions-pre&source=sql---75-frequently-asked-interview-questions&sidebar=0)
+# [Find the Largest Window Between User Visits](https://takeuforward.org/practice/core-subject/find-the-largest-window-between-user-visits?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
+![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
 
 ---
 
