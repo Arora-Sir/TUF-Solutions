@@ -1,6 +1,6 @@
-# [Available Seat Streaks](https://takeuforward.org/practice/sql/available-seat-streaks?category=consecutive-sequences-and-ranges&source=sql---75-frequently-asked-interview-questions&sidebar=0)
+# [Available Seat Streaks](https://takeuforward.org/practice/core-subject/available-seat-streaks?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
+![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-22c55e?style=for-the-badge)
 
 ---
 
