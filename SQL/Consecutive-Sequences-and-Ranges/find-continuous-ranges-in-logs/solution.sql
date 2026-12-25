@@ -1,4 +1,4 @@
-WITH NumberedLogs AS (
+WITH NumberedLogs AS(
     SELECT log_id, ROW_NUMBER() OVER(ORDER BY log_id) AS rn
     FROM Logs
 )

@@ -1,6 +1,6 @@
-# [Find Continuous Ranges in Logs](https://takeuforward.org/practice/sql/find-continuous-ranges-in-logs?category=consecutive-sequences-and-ranges&source=sql---75-frequently-asked-interview-questions&sidebar=0)
+# [Find Continuous Ranges in Logs](https://takeuforward.org/practice/core-subject/find-continuous-ranges-in-logs?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
+![Difficulty: Pro](https://img.shields.io/badge/Difficulty-Pro-ef4444?style=for-the-badge)
 
 ---
 
