@@ -1,6 +1,6 @@
-# [Track Continuous Periods of Task Failures and Successes](https://takeuforward.org/practice/sql/track-continuous-periods-of-task-failures-and-successes?category=consecutive-sequences-and-ranges&source=sql---75-frequently-asked-interview-questions&sidebar=0)
+# [Track Continuous Periods of Task Failures and Successes](https://takeuforward.org/practice/core-subject/track-continuous-periods-of-task-failures-and-successes?subject=dbms-databases-and-sql-explained-deeply)
 
-![Difficulty: Pro](https://img.shields.io/badge/Difficulty-Pro-ef4444?style=for-the-badge)
+![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-ef4444?style=for-the-badge)
 
 ---
 
